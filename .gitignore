@@ -1,0 +1,5 @@
+# local ignores - finley-z-johnson
+.direnv/
+.DS_Store
+node_modules/
+dist/
